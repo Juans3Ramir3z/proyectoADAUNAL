@@ -1,0 +1,19 @@
+Evaluador SINTÉTICO (simulación, no es un LLM real)
+Categorías: d = 5, opciones = (4, 4, 4, 6, 10)
+Configuraciones: M = 3840
+Instancias: n = 100
+Reglas: R = 12
+Evaluación exhaustiva: M*n = 384000 consultas
+
+=== coordinate_search (B = 384000) ===
+Estado: NO CERTIFICADO
+Motivo de parada: convergencia
+Mejor configuración: (0, 3, 0, 4, 0)
+Completo durante la búsqueda: 53 de 100 instancias (53.0%)
+Consultas nuevas: 3300
+Consultas reutilizadas: 7000
+Presupuesto restante: 380700
+Pasadas: 2
+Tiempo de búsqueda: 68.713 ms
+Validación posterior: 53 de 100 (53.0%)
+Consultas de validación (aparte): 100
