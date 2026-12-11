@@ -52,6 +52,7 @@ def leer_argumentos():
     p.add_argument("--satisfacibles", action="store_true",
                    help="al generar: toda instancia la resuelve alguna configuración")
     p.add_argument("--algoritmo", choices=[*ALGORITMOS, "comparar"])
+    p.add_argument("--regla", type=int, choices=(1, 2, 3))
     p.add_argument("--traza", action="store_true",
                    help="mostrar las decisiones paso a paso (usar con casos pequeños)")
     p.add_argument("--n0", type=int,
@@ -125,7 +126,7 @@ def ejecutar_algoritmo(caso, nombre, presupuesto, args):
         return backtracking(evaluador, caso.cobertura, caso.instancias, traza=traza)
     if nombre == "halving":
         n0 = 2 if args.n0 is None else args.n0
-        return successive_halving(evaluador, n0=n0, semilla=semilla, traza=traza)
+        return successive_halving(evaluador, n0=n0, semilla=semilla, traza=traza, regla=args.regla)
     if nombre == "coordinate":
         inicial = leer_configuracion(args.inicial) if args.inicial else None
         return coordinate_search(evaluador, n0=args.n0, inicial=inicial,
