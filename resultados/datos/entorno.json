@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-10 16:26",
+ "python": "3.13.0",
+ "sistema": "Windows-11-10.0.26300-SP0",
+ "procesador": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+ "procesador_nombre": "AMD Ryzen 3 3250U with Radeon Graphics",
+ "hilos_logicos": 4,
+ "memoria_ram_gb": 5.9,
+ "temporizador": "time.perf_counter",
+ "recolector_de_basura": "desactivado durante cada medición"
+}

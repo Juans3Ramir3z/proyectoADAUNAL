@@ -1,0 +1,2 @@
+# Los algoritmos y las pruebas solo usan la biblioteca estándar de Python.
+matplotlib>=3.8      # gráficas de los experimentos

@@ -1,0 +1,19 @@
+{
+  "reglas": ["json_valido", "una_palabra", "longitud_maxima", "incluye_termino"],
+  "categorias": [
+    {"nombre": "A", "opciones": [
+      ["una_palabra", "incluye_termino"],
+      ["json_valido", "una_palabra", "longitud_maxima"]
+    ]},
+    {"nombre": "B", "opciones": [
+      ["longitud_maxima"],
+      ["incluye_termino"]
+    ]}
+  ],
+  "instancias": [
+    ["json_valido"], ["json_valido"],
+    ["una_palabra"], ["una_palabra"], ["una_palabra"],
+    ["longitud_maxima"],
+    ["incluye_termino"], ["incluye_termino"], ["incluye_termino"], ["incluye_termino"]
+  ]
+}

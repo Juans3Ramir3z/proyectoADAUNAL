@@ -1,0 +1,16 @@
+{
+  "reglas": ["una_palabra", "json_valido"],
+  "categorias": [
+    {"nombre": "Instruccion", "opciones": [
+      ["una_palabra"],
+      ["una_palabra"],
+      ["json_valido"],
+      []
+    ]}
+  ],
+  "instancias": [
+    ["una_palabra"], ["una_palabra"],
+    ["json_valido"], ["json_valido"], ["json_valido"],
+    ["json_valido"], ["json_valido"], ["json_valido"]
+  ]
+}

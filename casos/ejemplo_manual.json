@@ -1,0 +1,13 @@
+{
+  "reglas": ["json_valido", "una_palabra", "longitud_maxima"],
+  "categorias": [
+    {"nombre": "Formato", "opciones": [["json_valido"], ["longitud_maxima"]]},
+    {"nombre": "Recordatorio", "opciones": [["una_palabra"], []]}
+  ],
+  "instancias": [
+    ["json_valido"],
+    ["json_valido"],
+    ["una_palabra"],
+    ["longitud_maxima"]
+  ]
+}
