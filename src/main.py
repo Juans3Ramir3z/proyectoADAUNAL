@@ -62,6 +62,8 @@ def leer_argumentos():
                    help="orden en que los heurísticos miran las instancias")
     p.add_argument("--sin-barajar", action="store_true",
                    help="usar las instancias en el orden del archivo")
+    p.add_argument("--regla", type=int, choices=[1, 2, 3], default=0,
+                   help="regla de la sustentación individual (se omite = algoritmo original)")
     p.add_argument("--presupuesto", type=int,
                    help="B; por defecto n con --config y M*n con --algoritmo")
     return p.parse_args()
@@ -129,7 +131,8 @@ def ejecutar_algoritmo(caso, nombre, presupuesto, args):
     if nombre == "coordinate":
         inicial = leer_configuracion(args.inicial) if args.inicial else None
         return coordinate_search(evaluador, n0=args.n0, inicial=inicial,
-                                 max_pasadas=args.pasadas, semilla=semilla, traza=traza)
+                                 max_pasadas=args.pasadas, semilla=semilla, traza=traza,
+                                 regla=args.regla)
     return reparto_uniforme(evaluador, semilla=semilla, traza=traza)
 
 
